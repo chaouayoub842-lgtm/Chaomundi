@@ -10,6 +10,11 @@
 
 /*HEADER*/
 header{
+  background-color: black;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
   box-shadow: 0 0 25px 10px #e6e6e6;
   height: 50px;
   display: flex;
@@ -27,6 +32,7 @@ header nav{
 
 header nav figure img {
   width: 65px;
+  margin-top: 5px;
 }
 
 /*list*/
@@ -40,7 +46,7 @@ header nav ul{
 
 header nav ul li a{
   text-decoration: none;
-  color: black;
+  color: white;
   font-weight: 600;
   padding-bottom: 5px;
   transition: all ease 2s;
@@ -56,8 +62,14 @@ header nav ul li a:hover{
 
 
 /*MAIN*/
-main article{
-  margin: 50px 0 0 5%;
+main{
+  margin-top: 80px;
+}
+
+/*article 1 : Hello*/
+main article .title,
+main article .paragraphs p{
+  margin-left: 5%;
 }
 
 main article .title h1{
@@ -80,6 +92,8 @@ main article .paragraphs p{
 /*hello*/
 main .hello{
   margin: 30px 0;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #b3aeae;
 }
 
 main .hello .ligne1,
@@ -248,4 +262,65 @@ main .hello .ligne3 .french .french-content
 p{
   font-size: 13px;
   font-weight: 600;
+}
+
+
+/*article2 : books by language*/
+main article h1{
+  font-size: 34px;
+}
+
+main article p{
+  color: #D7192D;
+  font-weight: 600;
+  font-size: 18px;
+} 
+
+main article .paragraphs2{
+  margin: 10px 0 30px 0;
+}
+
+main article .paragraphs2 p{
+  font-size: 12px;
+  color: black;
+}
+
+/*books*/
+main article{
+  width: 100%;
+  margin: 0 auto;
+}
+
+main article .article-content{
+  margin-left: 5%;
+}
+
+main article .book{
+  margin: 20px 0;
+  padding-bottom: 25px;
+}
+
+main article .book .ligne1,
+main article .book .ligne2,
+main article .book .ligne3{
+  width: 95%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 0;
+}
+
+main article .article-content .book .ligne1 .box,
+main article .article-content .book .ligne2 .box,
+main article .article-content .book .ligne3 .box{
+  width: 48%;
+  height: 100px;
+  border: 1px solid rgb(183, 175, 175);
+  transition: all ease 2s;
+}
+
+main article .article-content .book .ligne1 .box:hover,
+main article .article-content .book .ligne2 .box:hover,
+main article .article-content .book .ligne3 .box:hover{
+  border: 1px solid black;
 }
