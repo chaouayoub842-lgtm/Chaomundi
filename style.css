@@ -287,23 +287,23 @@ main article .paragraphs2 p{
 }
 
 /*books*/
-main article{
+main .article2{
   width: 100%;
-  margin: 0 auto;
+  margin: 30px auto;
 }
 
-main article .article-content{
+main .article2 .article-content{
   margin-left: 5%;
 }
 
-main article .book{
+main .article2 .book{
   margin: 20px 0;
   padding-bottom: 25px;
 }
 
-main article .book .ligne1,
-main article .book .ligne2,
-main article .book .ligne3{
+main .article2 .book .ligne1,
+main .article2 .book .ligne2,
+main .article2 .book .ligne3{
   width: 95%;
   display: flex;
   justify-content: space-between;
@@ -311,9 +311,9 @@ main article .book .ligne3{
   padding: 7px 0;
 }
 
-main article .article-content .book .ligne1 .box,
-main article .article-content .book .ligne2 .box,
-main article .article-content .book .ligne3 .box{
+main .article2 .article-content .book .ligne1 .box,
+main .article2 .article-content .book .ligne2 .box,
+main .article2 .article-content .book .ligne3 .box{
   width: 48%;
   height: 120px;
   border: 1px solid rgb(183, 175, 175);
@@ -321,18 +321,18 @@ main article .article-content .book .ligne3 .box{
   transition: all ease 2s;
 }
 
-main article .article-content .book .ligne1 .box:hover,
-main article .article-content .book .ligne2 .box:hover,
-main article .article-content .book .ligne3 .box:hover{
+main .article2 .article-content .book .ligne1 .box:hover,
+main .article2 .article-content .book .ligne2 .box:hover,
+main .article2 .article-content .book .ligne3 .box:hover{
   border: 1px solid black;
 }
 
 /*english*/
-main article .book .ligne1 .book-english{
+main .article2 .book .ligne1 .book-english{
   display: grid;
 }
 
-main article .book .ligne1 .book-english
+main .article2 .book .ligne1 .book-english
 .english-content{
   width: 90%;
   height: 90%;
@@ -342,37 +342,37 @@ main article .book .ligne1 .book-english
   margin: auto;
 }
 
-main article .book .ligne1 .book-english
+main .article2 .book .ligne1 .book-english
 .english-content .flex{
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-main article .book .ligne1 .book-english
+main .article2 .book .ligne1 .book-english
 .english-content .flex a img{
   width: 25px;
   height: 25px;
 }
 
-main article .book .ligne1 .book-english
+main .article2 .book .ligne1 .book-english
 .english-content span p{
   color: black;
   font-size: 19px;
 }
 
-main article .book .ligne1 .book-english
+main .article2 .book .ligne1 .book-english
 .english-content span #p{
   font-size: 10px;
   color: rgb(96, 89, 89);
 }
 
 /*spanish*/
-main article .book .ligne1 .book-spanish{
+main .article2 .book .ligne1 .book-spanish{
   display: grid;
 }
 
-main article .book .ligne1 .book-spanish
+main .article2 .book .ligne1 .book-spanish
 .spanish-content{
   width: 90%;
   height: 90%;
@@ -382,37 +382,37 @@ main article .book .ligne1 .book-spanish
   margin: auto;
 }
 
-main article .book .ligne1 .book-spanish
+main .article2 .book .ligne1 .book-spanish
 .spanish-content .flex{
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-main article .book .ligne1 .book-spanish
+main .article2 .book .ligne1 .book-spanish
 .spanish-content .flex a img{
   width: 25px;
   height: 25px;
 }
 
-main article .book .ligne1 .book-spanish
+main .article2 .book .ligne1 .book-spanish
 .spanish-content span p{
   color: black;
   font-size: 19px;
 }
 
-main article .book .ligne1 .book-spanish
+main .article2 .book .ligne1 .book-spanish
 .spanish-content span #p{
   font-size: 10px;
   color: rgb(96, 89, 89);
 }
 
 /*arabic*/
-main article .book .ligne2 .book-arabic{
+main .article2 .book .ligne2 .book-arabic{
   display: grid;
 }
 
-main article .book .ligne2 .book-arabic
+main .article2 .book .ligne2 .book-arabic
 .arabic-content{
   width: 90%;
   height: 90%;
@@ -422,37 +422,37 @@ main article .book .ligne2 .book-arabic
   margin: auto;
 }
 
-main article .book .ligne2 .book-arabic
+main .article2 .book .ligne2 .book-arabic
 .arabic-content .flex{
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-main article .book .ligne2 .book-arabic
+main .article2 .book .ligne2 .book-arabic
 .arabic-content .flex a img{
   width: 25px;
   height: 25px;
 }
 
-main article .book .ligne2 .book-arabic
+main .article2 .book .ligne2 .book-arabic
 .arabic-content span p{
   color: black;
   font-size: 19px;
 }
 
-main article .book .ligne2 .book-arabic
+main .article2 .book .ligne2 .book-arabic
 .arabic-content span #p{
   font-size: 10px;
   color: rgb(96, 89, 89);
 }
 
 /*turkish*/
-main article .book .ligne2 .book-turkish{
+main .article2 .book .ligne2 .book-turkish{
   display: grid;
 }
 
-main article .book .ligne2 .book-turkish
+main .article2 .book .ligne2 .book-turkish
 .turkish-content{
   width: 90%;
   height: 90%;
@@ -462,37 +462,37 @@ main article .book .ligne2 .book-turkish
   margin: auto;
 }
 
-main article .book .ligne2 .book-turkish
+main .article2 .book .ligne2 .book-turkish
 .turkish-content .flex{
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-main article .book .ligne2 .book-turkish
+main .article2 .book .ligne2 .book-turkish
 .turkish-content .flex a img{
   width: 25px;
   height: 25px;
 }
 
-main article .book .ligne2 .book-turkish
+main .article2 .book .ligne2 .book-turkish
 .turkish-content span p{
   color: black;
   font-size: 19px;
 }
 
-main article .book .ligne2 .book-turkish
+main .article2 .book .ligne2 .book-turkish
 .turkish-content span #p{
   font-size: 10px;
   color: rgb(96, 89, 89);
 }
 
 /*german*/
-main article .book .ligne3 .book-german{
+main .article2 .book .ligne3 .book-german{
   display: grid;
 }
 
-main article .book .ligne3 .book-german
+main .article2 .book .ligne3 .book-german
 .german-content{
   width: 90%;
   height: 90%;
@@ -502,37 +502,37 @@ main article .book .ligne3 .book-german
   margin: auto;
 }
 
-main article .book .ligne3 .book-german
+main .article2 .book .ligne3 .book-german
 .german-content .flex{
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-main article .book .ligne3 .book-german
+main .article2 .book .ligne3 .book-german
 .german-content .flex a img{
   width: 25px;
   height: 25px;
 }
 
-main article .book .ligne3 .book-german
+main .article2 .book .ligne3 .book-german
 .german-content span p{
   color: black;
   font-size: 19px;
 }
 
-main article .book .ligne3 .book-german
+main .article2 .book .ligne3 .book-german
 .german-content span #p{
   font-size: 10px;
   color: rgb(96, 89, 89);
 }
 
 /*french*/
-main article .book .ligne3 .book-french{
+main .article2 .book .ligne3 .book-french{
   display: grid;
 }
 
-main article .book .ligne3 .book-french
+main .article2 .book .ligne3 .book-french
 .french-content{
   width: 90%;
   height: 90%;
@@ -542,27 +542,182 @@ main article .book .ligne3 .book-french
   margin: auto;
 }
 
-main article .book .ligne3 .book-french
+main .article2 .book .ligne3 .book-french
 .french-content .flex{
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-main article .book .ligne3 .book-french
+main .article2 .book .ligne3 .book-french
 .french-content .flex a img{
   width: 25px;
   height: 25px;
 }
 
-main article .book .ligne3 .book-french
+main .article2 .book .ligne3 .book-french
 .french-content span p{
   color: black;
   font-size: 19px;
 }
 
-main article .book .ligne3 .book-french
+main .article2 .book .ligne3 .book-french
 .french-content span #p{
   font-size: 10px;
   color: rgb(96, 89, 89);
+}
+
+
+/*article3*/
+main .article3{
+  width: 100%;
+  height: auto;
+  background-color: black;
+  color: white;
+  padding-top: 30px;
+}
+
+main .article3 p,
+main .article3 h1{
+  margin-left: 5%;
+}
+
+main .article3 #number{
+  color: white;
+}
+
+main .article3 .paragraphs3{
+  margin: 10px 0 30px 0;
+}
+
+main .article3 .paragraphs3 p{
+  font-size: 12px;
+  color: white;
+}
+
+main .article3 .levels{
+  width: 90%;
+  margin: 0 auto 30px auto;
+}
+
+main .article3 .levels .ligne1{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+}
+
+main .article3 .levels .box{
+  display: grid;
+  width: 48%;
+  height: 150px;
+  border: 1px solid #b3aeae;
+  border-radius: 5px;
+}
+
+main .article3 .levels .box .box-content{
+  margin: auto;
+}
+
+main .article3 .levels .level3{
+  margin-top: 15px;
+}
+
+main .article3 .levels .ligne1 .box p{
+  font-size: 16px;
+  color: white;
+}
+
+main .article3 .levels .ligne1 .box #p{
+  font-size: 9px;
+  color: rgb(183, 175, 175);
+  margin-top: 7px;
+  line-height: 14px;
+}
+
+main .article3 .levels .level3 p{
+  font-size: 16px;
+  color: white;
+}
+
+main .article3 .levels .level3 #p{
+  font-size: 9px;
+  color: rgb(183, 175, 175);
+  margin-top: 7px;
+  line-height: 14px;
+}
+
+/*buttons*/
+main .article3 .buttons{
+  width: 90%;
+  margin: 0 auto;
+  padding-bottom: 30px;
+}
+
+main .article3 .buttons a{
+  text-decoration: none;
+  color: white;
+  transition: all ease 1s;
+}
+
+main .article3 .buttons a button{
+  display: inline-block;
+  width: 80px;
+  height: 35px;
+  margin-bottom: 5px;
+  background-color: black;
+  color: white;
+  border: 1px solid #b3aeae;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all ease 1s;
+}
+
+main .article3 .buttons a button:hover{
+  background-color: white;
+  color: black;
+}
+
+main .article3 .buttons a #all-languages{
+  width: 130px;
+}
+
+/*start learning button*/
+main .article3 .start{
+  padding-bottom: 30px;
+}
+
+main .article3 .start a{
+  text-decoration: none;
+}
+
+main .article3 .start a button{
+  width: 200px;
+  height: 35px;
+  margin-left: 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 0;
+  border-radius: 5px;
+  background-color: #D7192D;
+  transition: all ease 1s;
+}
+
+main .article3 .start a button:hover{
+  border: 1px solid #b3aeae;
+  background-color: black;
+}
+
+main .article3 .start a button span{
+  width: 95%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main .article3 .start a button span p{
+  color: white;
 }
