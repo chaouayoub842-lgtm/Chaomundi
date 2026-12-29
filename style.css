@@ -15,7 +15,7 @@ header{
   top: 0;
   left: 0;
   right: 0;
-  box-shadow: 0 0 25px 10px #e6e6e6;
+  box-shadow: 0 0 10px 5px black;
   height: 50px;
   display: flex;
   justify-content: space-between;
@@ -50,10 +50,6 @@ header nav ul li a{
   font-weight: 600;
   padding-bottom: 5px;
   transition: all ease 2s;
-}
-
-header nav ul li #books{
-  border-bottom: 3px solid #D7192D;
 }
 
 header nav ul li a:hover{
@@ -720,4 +716,507 @@ main .article3 .start a button span{
 
 main .article3 .start a button span p{
   color: white;
+}
+
+
+/*artcile4*/
+main .article4{
+  width: 90%;
+  margin: 0 auto;
+}
+
+main .article4 #number{
+  margin-top: 30px;
+}
+
+main .article4 .paragraphs4{
+  margin-top: 10px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #b3aeae;
+} 
+
+main .article4 .paragraphs4 p{
+  font-size: 12px;
+  color: rgb(96, 89, 89);
+  line-height: 17px;
+}
+
+/*country*/
+main .article4 .country a{
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+} 
+
+main .article4 .country a .spain{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding: 30px 0;
+  border-bottom: 1px solid #b3aeae;
+}  
+
+main .article4 .country a .spain 
+.box1{
+  width: 45%;
+}
+
+main .article4 .country a .spain 
+.box1 .div1{
+  display: flex;
+  align-items: center;
+}
+
+main .article4 .country a .spain 
+.box1 .div1 h1{
+  font-size: 28px;
+  margin-left: 10%;
+}
+
+main .article4 .country a .spain 
+.box1 .div2 p{
+  font-size: 14px;
+  color: black;
+}
+
+main .article4 .country a .spain 
+.box2{
+  width: 20%;
+}
+
+main .article4 .country a .spain 
+.box2 p{
+  color: rgb(96, 89, 89);
+  font-size: 15px;
+  text-align: center;
+  float: left;
+}
+
+main .article4 .country a .spain 
+.box3{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main .article4 .country a .spain 
+.box3 p{
+  color: black;
+}
+
+main .article4 .country a .spain 
+.box3 img{
+  width: 25px;
+  height: 25px;
+}
+
+/*usa-uk*/
+main .article4 .country a .usa-uk{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding: 30px 0;
+  border-bottom: 1px solid #b3aeae;
+}  
+
+main .article4 .country a .usa-uk
+.box1{
+  width: 45%;
+}
+
+main .article4 .country a .usa-uk
+.box1 .div1{
+  display: flex;
+  align-items: center;
+}
+
+main .article4 .country a .usa-uk
+.box1 .div1 h1{
+  font-size: 28px;
+  margin-left: 10%;
+}
+
+main .article4 .country a .usa-uk
+.box1 .div2 p{
+  font-size: 14px;
+  color: black;
+}
+
+main .article4 .country a .usa-uk
+.box2{
+  width: 20%;
+}
+
+main .article4 .country a .usa-uk
+.box2 p{
+  color: rgb(96, 89, 89);
+  font-size: 15px;
+  text-align: center;
+  float: left;
+}
+
+main .article4 .country a .usa-uk
+.box3{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main .article4 .country a .usa-uk
+.box3 p{
+  color: black;
+}
+
+main .article4 .country a .usa-uk 
+.box3 img{
+  width: 25px;
+  height: 25px;
+}
+
+
+/*algeria*/
+main .article4 .country a .algeria{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding: 30px 0;
+  border-bottom: 1px solid #b3aeae;
+}  
+
+main .article4 .country a .algeria
+.box1{
+  width: 45%;
+}
+
+main .article4 .country a .algeria
+.box1 .div1{
+  display: flex;
+  align-items: center;
+}
+
+main .article4 .country a .algeria
+.box1 .div1 h1{
+  font-size: 28px;
+  margin-left: 10%;
+}
+
+main .article4 .country a .algeria
+.box1 .div2 p{
+  font-size: 14px;
+  color: black;
+}
+
+main .article4 .country a .algeria
+.box2{
+  width: 20%;
+}
+
+main .article4 .country a .algeria
+.box2 p{
+  color: rgb(96, 89, 89);
+  font-size: 15px;
+  text-align: center;
+  float: left;
+}
+
+main .article4 .country a .algeria
+.box3{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main .article4 .country a .algeria
+.box3 p{
+  color: black;
+}
+
+main .article4 .country a .algeria 
+.box3 img{
+  width: 25px;
+  height: 25px;
+}
+
+/*turkey*/
+main .article4 .country a .turkey{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding: 30px 0;
+  border-bottom: 1px solid #b3aeae;
+}  
+
+main .article4 .country a .turkey
+.box1{
+  width: 45%;
+}
+
+main .article4 .country a .turkey
+.box1 .div1{
+  display: flex;
+  align-items: center;
+}
+
+main .article4 .country a .turkey
+.box1 .div1 h1{
+  font-size: 28px;
+  margin-left: 10%;
+}
+
+main .article4 .country a .turkey
+.box1 .div2 p{
+  font-size: 14px;
+  color: black;
+}
+
+main .article4 .country a .turkey
+.box2{
+  width: 20%;
+}
+
+main .article4 .country a .turkey
+.box2 p{
+  color: rgb(96, 89, 89);
+  font-size: 15px;
+  text-align: center;
+  float: left;
+}
+
+main .article4 .country a .turkey
+.box3{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main .article4 .country a .turkey
+.box3 p{
+  color: black;
+}
+
+main .article4 .country a .turkey 
+.box3 img{
+  width: 25px;
+  height: 25px;
+}
+
+/*germany*/
+main .article4 .country a .germany{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding: 30px 0;
+  border-bottom: 1px solid #b3aeae;
+}  
+
+main .article4 .country a .germany
+.box1{
+  width: 45%;
+}
+
+main .article4 .country a .germany
+.box1 .div1{
+  display: flex;
+  align-items: center;
+}
+
+main .article4 .country a .germany
+.box1 .div1 h1{
+  font-size: 28px;
+  margin-left: 10%;
+}
+
+main .article4 .country a .germany
+.box1 .div2 p{
+  font-size: 14px;
+  color: black;
+}
+
+main .article4 .country a .germany
+.box2{
+  width: 20%;
+}
+
+main .article4 .country a .germany
+.box2 p{
+  color: rgb(96, 89, 89);
+  font-size: 15px;
+  text-align: center;
+  float: left;
+}
+
+main .article4 .country a .germany
+.box3{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main .article4 .country a .germany
+.box3 p{
+  color: black;
+}
+
+main .article4 .country a .germany
+.box3 img{
+  width: 25px;
+  height: 25px;
+}
+
+/*france*/
+main .article4 .country a .france{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding: 30px 0;
+  border-bottom: 1px solid #b3aeae;
+}  
+
+main .article4 .country a .france
+.box1{
+  width: 45%;
+}
+
+main .article4 .country a .france
+.box1 .div1{
+  display: flex;
+  align-items: center;
+}
+
+main .article4 .country a .france
+.box1 .div1 h1{
+  font-size: 28px;
+  margin-left: 10%;
+}
+
+main .article4 .country a .france
+.box1 .div2 p{
+  font-size: 14px;
+  color: black;
+}
+
+main .article4 .country a .france
+.box2{
+  width: 20%;
+}
+
+main .article4 .country a .france
+.box2 p{
+  color: rgb(96, 89, 89);
+  font-size: 15px;
+  text-align: center;
+  float: left;
+}
+
+main .article4 .country a .france
+.box3{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main .article4 .country a .france
+.box3 p{
+  color: black;
+}
+
+main .article4 .country a .france
+.box3 img{
+  width: 25px;
+  height: 25px;
+}
+
+
+/*footer*/
+footer{
+  width: 100%;
+  height: auto;
+  background-color: black;
+  padding: 30px 0;
+}
+
+footer .footer-content{
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #4b4747;
+}
+
+footer .footer-content .box1{
+  width: 50%;
+}
+
+footer .footer-content figure img{
+  width: 100px;
+}
+
+footer .footer-content .informations{
+  color: rgb(183, 175, 175);
+  font-size: 12px;
+}
+
+footer .footer-content .box2{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 60%;
+}
+
+footer .footer-content .box2 .box2-content{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+footer .footer-content .box2 .box2-content .explore{
+  display: grid;
+}
+
+footer .footer-content .box2 .box2-content .explore p{
+  color: white;
+  font-weight: 600;
+}
+
+footer .footer-content .box2 .box2-content .explore a{
+  color: rgb(183, 175, 175);
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+footer .footer-content .box2 .box2-content .help{
+  display: grid;
+}
+
+footer .footer-content .box2 .box2-content .help p{
+  color: white;
+  font-weight: 600;
+}
+
+footer .footer-content .box2 .box2-content .help a{
+  color: rgb(183, 175, 175);
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+footer .copyright{
+  color: white;
+  margin: 15px 0 0 5%;
 }
