@@ -1,0 +1,461 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "inter", "cairo", sans-serif;
+  box-sizing: border-box;
+}
+
+/*HEADER*/
+header {
+  background-color: black;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  box-shadow: 0 0 10px 5px black;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+}
+
+header nav figure img {
+  width: 65px;
+  margin-top: 5px;
+}
+
+/*list*/
+header nav ul {
+  width: 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+}
+
+header nav ul li #cultures{
+  border-bottom: 3px solid #d7192d;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  padding-bottom: 5px;
+  transition: all ease 2s;
+}
+
+header nav ul li a:hover {
+  border-bottom: 3px solid #d7192d;
+}
+
+/*MAIN*/
+main {
+  margin-top: 80px;
+}
+
+main .article1 {
+  width: 90%;
+  margin: 0 auto;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgb(183, 175, 175);
+}
+
+main .article1 .title h1 {
+  font-size: 50px;
+}
+
+main .article1 .title h1 span {
+  color: #d7192d;
+}
+
+main .article1 .paragraph {
+  margin-bottom: 30px;
+}
+
+main .article1 .paragraph p {
+  font-size: 14px;
+  color: rgb(96, 89, 89);
+}
+
+main .article1 .cultures #p {
+  margin-bottom: 10px;
+  color: rgb(73, 68, 68);
+}
+
+main .article1 .cultures a {
+  text-decoration: none;
+  color: black;
+}
+
+/*algeria*/
+main .article1 .cultures a .algeria {
+  border: 1px solid black;
+  width: 100%;
+  height: 60px;
+  display: grid;
+  margin: 0 auto;
+}
+
+main .article1 .cultures a .algeria .algeria-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 95%;
+  margin: auto;
+}
+
+main .article1 .cultures a .algeria .algeria-content .left {
+  display: flex;
+  align-items: center;
+}
+
+main .article1 .cultures a .algeria .algeria-content .left p {
+  color: #d7192d;
+  font-weight: 600;
+  margin-right: 20px;
+}
+
+main .article1 .cultures a .algeria .algeria-content figure img {
+  width: 25px;
+  height: 25px;
+}
+
+/*france*/
+main .article1 .cultures a .france {
+  border-left: 1px solid black;
+  border-right: 1px solid black;
+  width: 100%;
+  height: 60px;
+  display: grid;
+  margin: 0 auto;
+}
+
+main .article1 .cultures a .france .france-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 95%;
+  margin: auto;
+}
+
+main .article1 .cultures a .france .france-content .left {
+  display: flex;
+  align-items: center;
+}
+
+main .article1 .cultures a .france .france-content .left p {
+  color: #d7192d;
+  font-weight: 600;
+  margin-right: 20px;
+}
+
+main .article1 .cultures a .france .france-content figure img {
+  width: 25px;
+  height: 25px;
+}
+
+/*germany*/
+main .article1 .cultures a .germany {
+  border: 1px solid black;
+  width: 100%;
+  height: 60px;
+  display: grid;
+  margin: 0 auto;
+}
+
+main .article1 .cultures a .germany .germany-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 95%;
+  margin: auto;
+}
+
+main .article1 .cultures a .germany .germany-content .left {
+  display: flex;
+  align-items: center;
+}
+
+main .article1 .cultures a .germany .germany-content .left p {
+  color: #d7192d;
+  font-weight: 600;
+  margin-right: 20px;
+}
+
+main .article1 .cultures a .germany .germany-content figure img {
+  width: 25px;
+  height: 25px;
+}
+
+/*spain*/
+main .article1 .cultures a .spain {
+  border-right: 1px solid black;
+  border-left: 1px solid black;
+  width: 100%;
+  height: 60px;
+  display: grid;
+  margin: 0 auto;
+}
+
+main .article1 .cultures a .spain .spain-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 95%;
+  margin: auto;
+}
+
+main .article1 .cultures a .spain .spain-content .left {
+  display: flex;
+  align-items: center;
+}
+
+main .article1 .cultures a .spain .spain-content .left p {
+  color: #d7192d;
+  font-weight: 600;
+  margin-right: 20px;
+}
+
+main .article1 .cultures a .spain .spain-content figure img {
+  width: 25px;
+  height: 25px;
+}
+
+/*turkey*/
+main .article1 .cultures a .turkey {
+  border: 1px solid black;
+  width: 100%;
+  height: 60px;
+  display: grid;
+  margin: 0 auto;
+}
+
+main .article1 .cultures a .turkey .turkey-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 95%;
+  margin: auto;
+}
+
+main .article1 .cultures a .turkey .turkey-content .left {
+  display: flex;
+  align-items: center;
+}
+
+main .article1 .cultures a .turkey .turkey-content .left p {
+  color: #d7192d;
+  font-weight: 600;
+  margin-right: 20px;
+}
+
+main .article1 .cultures a .turkey .turkey-content figure img {
+  width: 25px;
+  height: 25px;
+}
+
+/*usa*/
+main .article1 .cultures a .usa {
+  border-right: 1px solid black;
+  border-left: 1px solid black;
+  width: 100%;
+  height: 60px;
+  display: grid;
+  margin: 0 auto;
+}
+
+main .article1 .cultures a .usa .usa-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 95%;
+  margin: auto;
+}
+
+main .article1 .cultures a .usa .usa-content .left {
+  display: flex;
+  align-items: center;
+  width: 70%;
+}
+
+main .article1 .cultures a .usa .usa-content .left p {
+  color: #d7192d;
+  font-weight: 600;
+  margin-right: 20px;
+}
+
+main .article1 .cultures a .usa .usa-content figure img {
+  width: 25px;
+  height: 25px;
+}
+
+/*uk*/
+main .article1 .cultures a .uk {
+  border: 1px solid black;
+  width: 100%;
+  height: 60px;
+  display: grid;
+  margin: 0 auto;
+}
+
+main .article1 .cultures a .uk .uk-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 95%;
+  margin: auto;
+}
+
+main .article1 .cultures a .uk .uk-content .left {
+  display: flex;
+  align-items: center;
+}
+
+main .article1 .cultures a .uk .uk-content .left p {
+  color: #d7192d;
+  font-weight: 600;
+  margin-right: 20px;
+}
+
+main .article1 .cultures a .uk .uk-content figure img {
+  width: 25px;
+  height: 25px;
+}
+
+/*article2*/
+.article2 {
+  width: 90%;
+  margin: 0 auto;
+  padding: 30px 0;
+}
+
+.article2 .title h1 {
+  font-size: 42px;
+}
+
+.article2 .title p {
+  color: #d7192d;
+  font-weight: 600;
+}
+
+.article2 .title #p {
+  color: rgb(96, 89, 89);
+}
+
+.article2 .paragraph {
+  margin: 10px 0;
+  width: 90%;
+}
+
+.article2 .culture{
+    width: 260px;
+}
+
+.article2 .culture .culture-content{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.article2 .culture p{
+    border: 1px solid black;
+    border-radius: 5px;
+    width: 80px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    font-weight: 600;
+}
+
+/*footer*/
+footer {
+  width: 100%;
+  height: auto;
+  background-color: black;
+  padding: 30px 0;
+}
+
+footer .footer-content {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #4b4747;
+}
+
+footer .footer-content .box1 {
+  width: 50%;
+}
+
+footer .footer-content figure img {
+  width: 100px;
+}
+
+footer .footer-content .informations {
+  color: rgb(183, 175, 175);
+  font-size: 12px;
+}
+
+footer .footer-content .box2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 60%;
+}
+
+footer .footer-content .box2 .box2-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+footer .footer-content .box2 .box2-content .explore {
+  display: grid;
+}
+
+footer .footer-content .box2 .box2-content .explore p {
+  color: white;
+  font-weight: 600;
+}
+
+footer .footer-content .box2 .box2-content .explore a {
+  color: rgb(183, 175, 175);
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+footer .footer-content .box2 .box2-content .help {
+  display: grid;
+}
+
+footer .footer-content .box2 .box2-content .help p {
+  color: white;
+  font-weight: 600;
+}
+
+footer .footer-content .box2 .box2-content .help a {
+  color: rgb(183, 175, 175);
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+footer .copyright {
+  color: white;
+  margin: 15px 0 0 5%;
+}
